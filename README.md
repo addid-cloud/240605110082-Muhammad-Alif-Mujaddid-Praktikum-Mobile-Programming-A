@@ -31,15 +31,59 @@ Repositori ini berisi satu aplikasi Flutter yang menggabungkan praktikum dan tug
 | [12](lib/modules/modul_12/) | Reverse geocoding dari koordinat tetap | [PDF](lib/modules/modul_12/240605110082_Muhammad%20Alif%20Mujaddid.pdf) |
 | [13](lib/modules/modul_13/) | Demo pengelolaan postingan dengan REST API JSONPlaceholder | [PDF](lib/modules/modul_13/240605110082_Muhammad%20Alif%20Mujaddid.pdf) |
 
-## Penjelasan Modul 12 dan 13
+## Penjelasan Modul 1–13
 
-### Modul 12 — Reverse geocoding
+### Modul 01 — Pengenalan Flutter
 
-Tombol **Tampilkan Lokasi Saat Ini** mengubah koordinat yang sudah ditetapkan di kode menjadi nama kelurahan atau kecamatan dan kota. Modul ini menggunakan paket `geocoding` dan menampilkan indikator pemuatan serta pesan jika pencarian alamat gagal.
+Halaman **Program Pertamaku** dibuat sebagai `StatelessWidget` untuk memperkenalkan struktur dasar layar Flutter. `Scaffold` menyediakan `AppBar` dan area konten, lalu `Center` menempatkan teks `Hello, World!` di tengah layar.
+
+### Modul 02 — Tata letak dengan Row dan Column
+
+Praktikum menyusun kotak ikon secara vertikal dengan `Column`. Pada tugas, dua `Row` di dalam `Column` membentuk susunan empat ikon berlabel. Setiap ikon memakai widget `IconContainerWidget` yang dapat digunakan kembali dengan warna, ikon, dan teks berbeda.
+
+### Modul 03 — Perataan widget dan tampilan cuaca
+
+Demo menempatkan tiga kotak berukuran berbeda dalam satu `Row` yang berada di tengah layar. Tugas menerapkan `MainAxisAlignment.spaceEvenly` untuk meratakan jarak antara nama kota, suhu, dan prakiraan tiga hari pada contoh tampilan cuaca Malang dengan data statis.
+
+### Modul 04 — Pembagian ruang dengan Flexible dan Expanded
+
+Demo memperlihatkan bagaimana `Flexible` dengan `FlexFit.loose` memberi batas ukuran, sedangkan `Expanded` mengisi jatah ruang yang tersedia. Tugas menerapkan kedua widget tersebut untuk mengatur lebar kontrol pada tampilan pemutar musik.
+
+### Modul 05 — Ukuran, jarak, dan kartu
+
+`SizedBox` menetapkan ukuran widget atau jarak tetap, sedangkan `Spacer` membagi ruang kosong berdasarkan nilai `flex`. Demo `Card` mengelompokkan informasi wisata Bromo, lalu tugas memakai pola kartu untuk menampilkan judul lagu, nama artis, dan ikon favorit.
+
+### Modul 06 — GridView dan ListView
+
+Demo dasar menyusun item lokal dalam kisi dan daftar. `GridView.builder` dan `ListView.builder` memakai data berita teknologi dari API, sedangkan tugas menampilkan katalog gim FreeToGame dalam daftar yang bisa digulir.
+
+### Modul 07 — Navigasi antarhalaman
+
+Praktikum mendaftarkan halaman awal dan `/tujuan` sebagai rute bernama. Tombol **Ke halaman tujuan** membuka layar kedua dengan `Navigator.pushNamed`, lalu `Navigator.pop` mengembalikan pengguna ke halaman sebelumnya.
+
+### Modul 08 — Pengiriman data melalui named route
+
+Halaman awal mengambil informasi gim dari FreeToGame. Saat pengguna membuka halaman tujuan, `Navigator.pushNamed` mengirim objek `ScreenArgument`. Halaman tujuan mengambil argumen melalui `ModalRoute` dan menampilkan sampul, judul, serta deskripsi gim.
+
+### Modul 09 — Pengelolaan state dengan StatefulWidget
+
+Demo tombol suka memakai `setState` untuk memperbarui ikon dan jumlah suka saat pengguna menekan tombol. Tugas menerapkan pola yang sama pada penghitung tasbih hingga 33. `ValueNotifier` meneruskan persentase hitungan ke indikator progres berbentuk lingkaran, dan tombol reset mengembalikannya ke nol.
+
+### Modul 10 — Katalog gim dan deserialisasi JSON
+
+Aplikasi mengambil daftar gim dari FreeToGame dan mengirim ID gim yang dipilih ke halaman detail untuk memuat data tambahan. Respons JSON dipetakan ke model `Game` dan `Detailgame`. `FutureBuilder` menangani tampilan pemuatan, galat, dan data, sedangkan halaman detail menyajikan persyaratan sistem, tangkapan layar, serta deskripsi yang dapat diperluas.
+
+### Modul 11 — Pengelolaan state reaktif dengan GetX
+
+`CTasbihPage` menyimpan hitungan dan progres sebagai variabel reaktif dengan `.obs`. Widget `Obx` memperbarui angka dan bilah progres ketika pengguna menambah hitungan hingga 33 atau menekan tombol reset.
+
+### Modul 12 — Lokasi dan reverse geocoding
+
+Tombol **Tampilkan Lokasi Saat Ini** memanggil `placemarkFromCoordinates` dari paket `geocoding` dengan koordinat tetap. Aplikasi menampilkan kelurahan atau kecamatan dan kota berdasarkan hasil pertama. Selama pencarian berlangsung, indikator pemuatan tampil dan tombol dinonaktifkan. Pesan galat muncul jika pencarian gagal atau hasilnya kosong.
 
 ### Modul 13 — REST API JSONPlaceholder
 
-Modul ini menggunakan paket `http` untuk mengirim permintaan `POST`, `PUT`, dan `DELETE`. Aplikasi menampilkan postingan dari respons API, menyediakan formulir tambah dan ubah, serta meminta konfirmasi sebelum menghapus. Operasi melalui JSONPlaceholder bersifat simulasi. Permintaan `PUT` pada implementasi saat ini diarahkan ke `/posts/1`.
+Aplikasi memakai paket `http` untuk mengirim `POST`, `PUT`, dan `DELETE` ke JSONPlaceholder. Data dari respons tambah dan ubah ditampilkan dalam satu kartu. Penghapusan memakai dialog konfirmasi dan mengosongkan kartu setelah respons berhasil. Perubahan di JSONPlaceholder bersifat simulasi, dan permintaan `PUT` pada demo ini selalu diarahkan ke `/posts/1`.
 
 ## Cara menjalankan
 
