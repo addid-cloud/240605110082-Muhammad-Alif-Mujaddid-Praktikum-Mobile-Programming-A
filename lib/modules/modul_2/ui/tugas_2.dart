@@ -11,23 +11,43 @@ class Tugas2 extends StatelessWidget {
       body: Center(
         child: Column(
           mainAxisAlignment: MainAxisAlignment.center,
-            children: [
-              Row(
-                mainAxisAlignment: MainAxisAlignment.center,
-                children: [
-                  IconContainerWidget(bgColor: Colors.red, iconColor: Colors.white, icon: Icons.favorite, text: 'Favourite Icon'),
-                  IconContainerWidget(bgColor: Colors.blue, iconColor: Colors.white, icon: Icons.thumb_up, text: 'Thumb up Icon',),
-                ],
-              ),
-              SizedBox(height: 5,),
-              Row(
-                mainAxisAlignment: MainAxisAlignment.center,
-                children: [
-                  IconContainerWidget(bgColor: Colors.green, iconColor: Colors.white, icon: Icons.settings, text: 'Settings Icon'),
-                  IconContainerWidget(bgColor: Colors.orange, iconColor: Colors.white, icon: Icons.person, text: 'Person Icon'),
-                ],
-              ),
-            ],
+          children: [
+            Row(
+              mainAxisAlignment: MainAxisAlignment.center,
+              children: [
+                IconContainerWidget(
+                  bgColor: Colors.red,
+                  iconColor: Colors.white,
+                  icon: Icons.favorite,
+                  text: 'Favourite Icon',
+                ),
+                IconContainerWidget(
+                  bgColor: Colors.blue,
+                  iconColor: Colors.white,
+                  icon: Icons.thumb_up,
+                  text: 'Thumb up Icon',
+                ),
+              ],
+            ),
+            SizedBox(height: 5),
+            Row(
+              mainAxisAlignment: MainAxisAlignment.center,
+              children: [
+                IconContainerWidget(
+                  bgColor: Colors.green,
+                  iconColor: Colors.white,
+                  icon: Icons.settings,
+                  text: 'Settings Icon',
+                ),
+                IconContainerWidget(
+                  bgColor: Colors.orange,
+                  iconColor: Colors.white,
+                  icon: Icons.person,
+                  text: 'Person Icon',
+                ),
+              ],
+            ),
+          ],
         ),
       ),
     );

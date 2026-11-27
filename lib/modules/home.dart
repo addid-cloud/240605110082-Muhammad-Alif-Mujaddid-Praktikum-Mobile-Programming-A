@@ -18,8 +18,19 @@ class Home extends StatelessWidget {
                 child: Container(
                   margin: const EdgeInsets.all(10),
                   padding: const EdgeInsets.all(10),
-                  decoration: BoxDecoration(border: Border.all(color: Colors.blue), color: Colors.blue.shade200, borderRadius: BorderRadius.circular(10)),
-                  child: const Text('Tugas Modul 1', style: TextStyle(fontSize: 20, fontWeight: FontWeight.bold, color: Colors.white)),
+                  decoration: BoxDecoration(
+                    border: Border.all(color: Colors.blue),
+                    color: Colors.blue.shade200,
+                    borderRadius: BorderRadius.circular(10),
+                  ),
+                  child: const Text(
+                    'Tugas Modul 1',
+                    style: TextStyle(
+                      fontSize: 20,
+                      fontWeight: FontWeight.bold,
+                      color: Colors.white,
+                    ),
+                  ),
                 ),
               ),
               InkWell(
@@ -27,8 +38,19 @@ class Home extends StatelessWidget {
                 child: Container(
                   margin: const EdgeInsets.all(10),
                   padding: const EdgeInsets.all(10),
-                  decoration: BoxDecoration(border: Border.all(color: Colors.blue), color: Colors.blue.shade200, borderRadius: BorderRadius.circular(10)),
-                  child: const Text('Praktikum Modul 2', style: TextStyle(fontSize: 20, fontWeight: FontWeight.bold, color: Colors.white)),
+                  decoration: BoxDecoration(
+                    border: Border.all(color: Colors.blue),
+                    color: Colors.blue.shade200,
+                    borderRadius: BorderRadius.circular(10),
+                  ),
+                  child: const Text(
+                    'Praktikum Modul 2',
+                    style: TextStyle(
+                      fontSize: 20,
+                      fontWeight: FontWeight.bold,
+                      color: Colors.white,
+                    ),
+                  ),
                 ),
               ),
               InkWell(
@@ -36,8 +58,19 @@ class Home extends StatelessWidget {
                 child: Container(
                   margin: const EdgeInsets.all(10),
                   padding: const EdgeInsets.all(10),
-                  decoration: BoxDecoration(border: Border.all(color: Colors.blue), color: Colors.blue.shade200, borderRadius: BorderRadius.circular(10)),
-                  child: const Text('Tugas Modul 2', style: TextStyle(fontSize: 20, fontWeight: FontWeight.bold, color: Colors.white)),
+                  decoration: BoxDecoration(
+                    border: Border.all(color: Colors.blue),
+                    color: Colors.blue.shade200,
+                    borderRadius: BorderRadius.circular(10),
+                  ),
+                  child: const Text(
+                    'Tugas Modul 2',
+                    style: TextStyle(
+                      fontSize: 20,
+                      fontWeight: FontWeight.bold,
+                      color: Colors.white,
+                    ),
+                  ),
                 ),
               ),
               InkWell(
@@ -45,8 +78,19 @@ class Home extends StatelessWidget {
                 child: Container(
                   margin: const EdgeInsets.all(10),
                   padding: const EdgeInsets.all(10),
-                  decoration: BoxDecoration(border: Border.all(color: Colors.blue), color: Colors.blue.shade200, borderRadius: BorderRadius.circular(10)),
-                  child: const Text('Praktikum Modul 3', style: TextStyle(fontSize: 20, fontWeight: FontWeight.bold, color: Colors.white)),
+                  decoration: BoxDecoration(
+                    border: Border.all(color: Colors.blue),
+                    color: Colors.blue.shade200,
+                    borderRadius: BorderRadius.circular(10),
+                  ),
+                  child: const Text(
+                    'Praktikum Modul 3',
+                    style: TextStyle(
+                      fontSize: 20,
+                      fontWeight: FontWeight.bold,
+                      color: Colors.white,
+                    ),
+                  ),
                 ),
               ),
               InkWell(
@@ -54,8 +98,19 @@ class Home extends StatelessWidget {
                 child: Container(
                   margin: const EdgeInsets.all(10),
                   padding: const EdgeInsets.all(10),
-                  decoration: BoxDecoration(border: Border.all(color: Colors.blue), color: Colors.blue.shade200, borderRadius: BorderRadius.circular(10)),
-                  child: const Text('Tugas Modul 3', style: TextStyle(fontSize: 20, fontWeight: FontWeight.bold, color: Colors.white)),
+                  decoration: BoxDecoration(
+                    border: Border.all(color: Colors.blue),
+                    color: Colors.blue.shade200,
+                    borderRadius: BorderRadius.circular(10),
+                  ),
+                  child: const Text(
+                    'Tugas Modul 3',
+                    style: TextStyle(
+                      fontSize: 20,
+                      fontWeight: FontWeight.bold,
+                      color: Colors.white,
+                    ),
+                  ),
                 ),
               ),
               InkWell(
@@ -63,8 +118,19 @@ class Home extends StatelessWidget {
                 child: Container(
                   margin: const EdgeInsets.all(10),
                   padding: const EdgeInsets.all(10),
-                  decoration: BoxDecoration(border: Border.all(color: Colors.blue), color: Colors.blue.shade200, borderRadius: BorderRadius.circular(10)),
-                  child: const Text('Praktikum Modul 4', style: TextStyle(fontSize: 20, fontWeight: FontWeight.bold, color: Colors.white)),
+                  decoration: BoxDecoration(
+                    border: Border.all(color: Colors.blue),
+                    color: Colors.blue.shade200,
+                    borderRadius: BorderRadius.circular(10),
+                  ),
+                  child: const Text(
+                    'Praktikum Modul 4',
+                    style: TextStyle(
+                      fontSize: 20,
+                      fontWeight: FontWeight.bold,
+                      color: Colors.white,
+                    ),
+                  ),
                 ),
               ),
               InkWell(
@@ -72,8 +138,19 @@ class Home extends StatelessWidget {
                 child: Container(
                   margin: const EdgeInsets.all(10),
                   padding: const EdgeInsets.all(10),
-                  decoration: BoxDecoration(border: Border.all(color: Colors.blue), color: Colors.blue.shade200, borderRadius: BorderRadius.circular(10)),
-                  child: const Text('Tugas Modul 4', style: TextStyle(fontSize: 20, fontWeight: FontWeight.bold, color: Colors.white)),
+                  decoration: BoxDecoration(
+                    border: Border.all(color: Colors.blue),
+                    color: Colors.blue.shade200,
+                    borderRadius: BorderRadius.circular(10),
+                  ),
+                  child: const Text(
+                    'Tugas Modul 4',
+                    style: TextStyle(
+                      fontSize: 20,
+                      fontWeight: FontWeight.bold,
+                      color: Colors.white,
+                    ),
+                  ),
                 ),
               ),
               InkWell(
@@ -81,8 +158,19 @@ class Home extends StatelessWidget {
                 child: Container(
                   margin: const EdgeInsets.all(10),
                   padding: const EdgeInsets.all(10),
-                  decoration: BoxDecoration(border: Border.all(color: Colors.blue), color: Colors.blue.shade200, borderRadius: BorderRadius.circular(10)),
-                  child: const Text('Praktikum Modul 5', style: TextStyle(fontSize: 20, fontWeight: FontWeight.bold, color: Colors.white)),
+                  decoration: BoxDecoration(
+                    border: Border.all(color: Colors.blue),
+                    color: Colors.blue.shade200,
+                    borderRadius: BorderRadius.circular(10),
+                  ),
+                  child: const Text(
+                    'Praktikum Modul 5',
+                    style: TextStyle(
+                      fontSize: 20,
+                      fontWeight: FontWeight.bold,
+                      color: Colors.white,
+                    ),
+                  ),
                 ),
               ),
               InkWell(
@@ -90,8 +178,19 @@ class Home extends StatelessWidget {
                 child: Container(
                   margin: const EdgeInsets.all(10),
                   padding: const EdgeInsets.all(10),
-                  decoration: BoxDecoration(border: Border.all(color: Colors.blue), color: Colors.blue.shade200, borderRadius: BorderRadius.circular(10)),
-                  child: const Text('Praktikum Modul 5 Card', style: TextStyle(fontSize: 20, fontWeight: FontWeight.bold, color: Colors.white)),
+                  decoration: BoxDecoration(
+                    border: Border.all(color: Colors.blue),
+                    color: Colors.blue.shade200,
+                    borderRadius: BorderRadius.circular(10),
+                  ),
+                  child: const Text(
+                    'Praktikum Modul 5 Card',
+                    style: TextStyle(
+                      fontSize: 20,
+                      fontWeight: FontWeight.bold,
+                      color: Colors.white,
+                    ),
+                  ),
                 ),
               ),
               InkWell(
@@ -99,8 +198,19 @@ class Home extends StatelessWidget {
                 child: Container(
                   margin: const EdgeInsets.all(10),
                   padding: const EdgeInsets.all(10),
-                  decoration: BoxDecoration(border: Border.all(color: Colors.blue), color: Colors.blue.shade200, borderRadius: BorderRadius.circular(10)),
-                  child: const Text('Tugas 5', style: TextStyle(fontSize: 20, fontWeight: FontWeight.bold, color: Colors.white)),
+                  decoration: BoxDecoration(
+                    border: Border.all(color: Colors.blue),
+                    color: Colors.blue.shade200,
+                    borderRadius: BorderRadius.circular(10),
+                  ),
+                  child: const Text(
+                    'Tugas 5',
+                    style: TextStyle(
+                      fontSize: 20,
+                      fontWeight: FontWeight.bold,
+                      color: Colors.white,
+                    ),
+                  ),
                 ),
               ),
               InkWell(
@@ -108,8 +218,19 @@ class Home extends StatelessWidget {
                 child: Container(
                   margin: const EdgeInsets.all(10),
                   padding: const EdgeInsets.all(10),
-                  decoration: BoxDecoration(border: Border.all(color: Colors.blue), color: Colors.blue.shade200, borderRadius: BorderRadius.circular(10)),
-                  child: const Text('Praktikum Modul 6', style: TextStyle(fontSize: 20, fontWeight: FontWeight.bold, color: Colors.white)),
+                  decoration: BoxDecoration(
+                    border: Border.all(color: Colors.blue),
+                    color: Colors.blue.shade200,
+                    borderRadius: BorderRadius.circular(10),
+                  ),
+                  child: const Text(
+                    'Praktikum Modul 6',
+                    style: TextStyle(
+                      fontSize: 20,
+                      fontWeight: FontWeight.bold,
+                      color: Colors.white,
+                    ),
+                  ),
                 ),
               ),
               InkWell(
@@ -117,8 +238,19 @@ class Home extends StatelessWidget {
                 child: Container(
                   margin: const EdgeInsets.all(10),
                   padding: const EdgeInsets.all(10),
-                  decoration: BoxDecoration(border: Border.all(color: Colors.blue), color: Colors.blue.shade200, borderRadius: BorderRadius.circular(10)),
-                  child: const Text('Praktikum Modul 6 Demo ListView', style: TextStyle(fontSize: 20, fontWeight: FontWeight.bold, color: Colors.white)),
+                  decoration: BoxDecoration(
+                    border: Border.all(color: Colors.blue),
+                    color: Colors.blue.shade200,
+                    borderRadius: BorderRadius.circular(10),
+                  ),
+                  child: const Text(
+                    'Praktikum Modul 6 Demo ListView',
+                    style: TextStyle(
+                      fontSize: 20,
+                      fontWeight: FontWeight.bold,
+                      color: Colors.white,
+                    ),
+                  ),
                 ),
               ),
               InkWell(
@@ -126,8 +258,19 @@ class Home extends StatelessWidget {
                 child: Container(
                   margin: const EdgeInsets.all(10),
                   padding: const EdgeInsets.all(10),
-                  decoration: BoxDecoration(border: Border.all(color: Colors.blue), color: Colors.blue.shade200, borderRadius: BorderRadius.circular(10)),
-                  child: const Text('Praktikum Modul 6 Demo GridViewBuilder', style: TextStyle(fontSize: 20, fontWeight: FontWeight.bold, color: Colors.white)),
+                  decoration: BoxDecoration(
+                    border: Border.all(color: Colors.blue),
+                    color: Colors.blue.shade200,
+                    borderRadius: BorderRadius.circular(10),
+                  ),
+                  child: const Text(
+                    'Praktikum Modul 6 Demo GridViewBuilder',
+                    style: TextStyle(
+                      fontSize: 20,
+                      fontWeight: FontWeight.bold,
+                      color: Colors.white,
+                    ),
+                  ),
                 ),
               ),
               InkWell(
@@ -135,8 +278,19 @@ class Home extends StatelessWidget {
                 child: Container(
                   margin: const EdgeInsets.all(10),
                   padding: const EdgeInsets.all(10),
-                  decoration: BoxDecoration(border: Border.all(color: Colors.blue), color: Colors.blue.shade200, borderRadius: BorderRadius.circular(10)),
-                  child: const Text('Praktikum Modul 6 Demo ListViewBuilder', style: TextStyle(fontSize: 20, fontWeight: FontWeight.bold, color: Colors.white)),
+                  decoration: BoxDecoration(
+                    border: Border.all(color: Colors.blue),
+                    color: Colors.blue.shade200,
+                    borderRadius: BorderRadius.circular(10),
+                  ),
+                  child: const Text(
+                    'Praktikum Modul 6 Demo ListViewBuilder',
+                    style: TextStyle(
+                      fontSize: 20,
+                      fontWeight: FontWeight.bold,
+                      color: Colors.white,
+                    ),
+                  ),
                 ),
               ),
               InkWell(
@@ -144,8 +298,19 @@ class Home extends StatelessWidget {
                 child: Container(
                   margin: const EdgeInsets.all(10),
                   padding: const EdgeInsets.all(10),
-                  decoration: BoxDecoration(border: Border.all(color: Colors.blue), color: Colors.blue.shade200, borderRadius: BorderRadius.circular(10)),
-                  child: const Text('Tugas 6', style: TextStyle(fontSize: 20, fontWeight: FontWeight.bold, color: Colors.white)),
+                  decoration: BoxDecoration(
+                    border: Border.all(color: Colors.blue),
+                    color: Colors.blue.shade200,
+                    borderRadius: BorderRadius.circular(10),
+                  ),
+                  child: const Text(
+                    'Tugas 6',
+                    style: TextStyle(
+                      fontSize: 20,
+                      fontWeight: FontWeight.bold,
+                      color: Colors.white,
+                    ),
+                  ),
                 ),
               ),
               InkWell(
@@ -153,8 +318,19 @@ class Home extends StatelessWidget {
                 child: Container(
                   margin: const EdgeInsets.all(10),
                   padding: const EdgeInsets.all(10),
-                  decoration: BoxDecoration(border: Border.all(color: Colors.blue), color: Colors.blue.shade200, borderRadius: BorderRadius.circular(10)),
-                  child: const Text('Praktikum 7', style: TextStyle(fontSize: 20, fontWeight: FontWeight.bold, color: Colors.white)),
+                  decoration: BoxDecoration(
+                    border: Border.all(color: Colors.blue),
+                    color: Colors.blue.shade200,
+                    borderRadius: BorderRadius.circular(10),
+                  ),
+                  child: const Text(
+                    'Praktikum 7',
+                    style: TextStyle(
+                      fontSize: 20,
+                      fontWeight: FontWeight.bold,
+                      color: Colors.white,
+                    ),
+                  ),
                 ),
               ),
               InkWell(
@@ -162,8 +338,19 @@ class Home extends StatelessWidget {
                 child: Container(
                   margin: const EdgeInsets.all(10),
                   padding: const EdgeInsets.all(10),
-                  decoration: BoxDecoration(border: Border.all(color: Colors.blue), color: Colors.blue.shade200, borderRadius: BorderRadius.circular(10)),
-                  child: const Text('tugas 7', style: TextStyle(fontSize: 20, fontWeight: FontWeight.bold, color: Colors.white)),
+                  decoration: BoxDecoration(
+                    border: Border.all(color: Colors.blue),
+                    color: Colors.blue.shade200,
+                    borderRadius: BorderRadius.circular(10),
+                  ),
+                  child: const Text(
+                    'tugas 7',
+                    style: TextStyle(
+                      fontSize: 20,
+                      fontWeight: FontWeight.bold,
+                      color: Colors.white,
+                    ),
+                  ),
                 ),
               ),
               InkWell(
@@ -171,8 +358,19 @@ class Home extends StatelessWidget {
                 child: Container(
                   margin: const EdgeInsets.all(10),
                   padding: const EdgeInsets.all(10),
-                  decoration: BoxDecoration(border: Border.all(color: Colors.blue), color: Colors.blue.shade200, borderRadius: BorderRadius.circular(10)),
-                  child: const Text('Praktikum 8', style: TextStyle(fontSize: 20, fontWeight: FontWeight.bold, color: Colors.white)),
+                  decoration: BoxDecoration(
+                    border: Border.all(color: Colors.blue),
+                    color: Colors.blue.shade200,
+                    borderRadius: BorderRadius.circular(10),
+                  ),
+                  child: const Text(
+                    'Praktikum 8',
+                    style: TextStyle(
+                      fontSize: 20,
+                      fontWeight: FontWeight.bold,
+                      color: Colors.white,
+                    ),
+                  ),
                 ),
               ),
               InkWell(
@@ -180,8 +378,19 @@ class Home extends StatelessWidget {
                 child: Container(
                   margin: const EdgeInsets.all(10),
                   padding: const EdgeInsets.all(10),
-                  decoration: BoxDecoration(border: Border.all(color: Colors.blue), color: Colors.blue.shade200, borderRadius: BorderRadius.circular(10)),
-                  child: const Text('Praktikum 9', style: TextStyle(fontSize: 20, fontWeight: FontWeight.bold, color: Colors.white)),
+                  decoration: BoxDecoration(
+                    border: Border.all(color: Colors.blue),
+                    color: Colors.blue.shade200,
+                    borderRadius: BorderRadius.circular(10),
+                  ),
+                  child: const Text(
+                    'Praktikum 9',
+                    style: TextStyle(
+                      fontSize: 20,
+                      fontWeight: FontWeight.bold,
+                      color: Colors.white,
+                    ),
+                  ),
                 ),
               ),
               InkWell(
@@ -189,8 +398,19 @@ class Home extends StatelessWidget {
                 child: Container(
                   margin: const EdgeInsets.all(10),
                   padding: const EdgeInsets.all(10),
-                  decoration: BoxDecoration(border: Border.all(color: Colors.blue), color: Colors.blue.shade200, borderRadius: BorderRadius.circular(10)),
-                  child: const Text('Tugas 9', style: TextStyle(fontSize: 20, fontWeight: FontWeight.bold, color: Colors.white)),
+                  decoration: BoxDecoration(
+                    border: Border.all(color: Colors.blue),
+                    color: Colors.blue.shade200,
+                    borderRadius: BorderRadius.circular(10),
+                  ),
+                  child: const Text(
+                    'Tugas 9',
+                    style: TextStyle(
+                      fontSize: 20,
+                      fontWeight: FontWeight.bold,
+                      color: Colors.white,
+                    ),
+                  ),
                 ),
               ),
               InkWell(
@@ -198,8 +418,19 @@ class Home extends StatelessWidget {
                 child: Container(
                   margin: const EdgeInsets.all(10),
                   padding: const EdgeInsets.all(10),
-                  decoration: BoxDecoration(border: Border.all(color: Colors.blue), color: Colors.blue.shade200, borderRadius: BorderRadius.circular(10)),
-                  child: const Text('Praktikum 10', style: TextStyle(fontSize: 20, fontWeight: FontWeight.bold, color: Colors.white)),
+                  decoration: BoxDecoration(
+                    border: Border.all(color: Colors.blue),
+                    color: Colors.blue.shade200,
+                    borderRadius: BorderRadius.circular(10),
+                  ),
+                  child: const Text(
+                    'Praktikum 10',
+                    style: TextStyle(
+                      fontSize: 20,
+                      fontWeight: FontWeight.bold,
+                      color: Colors.white,
+                    ),
+                  ),
                 ),
               ),
               InkWell(
@@ -207,8 +438,19 @@ class Home extends StatelessWidget {
                 child: Container(
                   margin: const EdgeInsets.all(10),
                   padding: const EdgeInsets.all(10),
-                  decoration: BoxDecoration(border: Border.all(color: Colors.blue), color: Colors.blue.shade200, borderRadius: BorderRadius.circular(10)),
-                  child: const Text('Praktikum 11', style: TextStyle(fontSize: 20, fontWeight: FontWeight.bold, color: Colors.white)),
+                  decoration: BoxDecoration(
+                    border: Border.all(color: Colors.blue),
+                    color: Colors.blue.shade200,
+                    borderRadius: BorderRadius.circular(10),
+                  ),
+                  child: const Text(
+                    'Praktikum 11',
+                    style: TextStyle(
+                      fontSize: 20,
+                      fontWeight: FontWeight.bold,
+                      color: Colors.white,
+                    ),
+                  ),
                 ),
               ),
               InkWell(
@@ -216,8 +458,19 @@ class Home extends StatelessWidget {
                 child: Container(
                   margin: const EdgeInsets.all(10),
                   padding: const EdgeInsets.all(10),
-                  decoration: BoxDecoration(border: Border.all(color: Colors.blue), color: Colors.blue.shade200, borderRadius: BorderRadius.circular(10)),
-                  child: const Text('Praktikum 12', style: TextStyle(fontSize: 20, fontWeight: FontWeight.bold, color: Colors.white)),
+                  decoration: BoxDecoration(
+                    border: Border.all(color: Colors.blue),
+                    color: Colors.blue.shade200,
+                    borderRadius: BorderRadius.circular(10),
+                  ),
+                  child: const Text(
+                    'Praktikum 12',
+                    style: TextStyle(
+                      fontSize: 20,
+                      fontWeight: FontWeight.bold,
+                      color: Colors.white,
+                    ),
+                  ),
                 ),
               ),
               InkWell(
@@ -225,8 +478,19 @@ class Home extends StatelessWidget {
                 child: Container(
                   margin: const EdgeInsets.all(10),
                   padding: const EdgeInsets.all(10),
-                  decoration: BoxDecoration(border: Border.all(color: Colors.blue), color: Colors.blue.shade200, borderRadius: BorderRadius.circular(10)),
-                  child: const Text('Praktikum 13', style: TextStyle(fontSize: 20, fontWeight: FontWeight.bold, color: Colors.white)),
+                  decoration: BoxDecoration(
+                    border: Border.all(color: Colors.blue),
+                    color: Colors.blue.shade200,
+                    borderRadius: BorderRadius.circular(10),
+                  ),
+                  child: const Text(
+                    'Praktikum 13',
+                    style: TextStyle(
+                      fontSize: 20,
+                      fontWeight: FontWeight.bold,
+                      color: Colors.white,
+                    ),
+                  ),
                 ),
               ),
             ],

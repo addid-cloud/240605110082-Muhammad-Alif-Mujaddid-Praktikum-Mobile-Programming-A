@@ -9,6 +9,38 @@ class Praktikum9 extends StatefulWidget {
 
 class _Praktikum9State extends State<Praktikum9> {
   @override
+  Widget build(BuildContext context) {
+    return const MaterialApp(
+      title: 'Stateful Widget Demo',
+      home: LikeButtonPage(),
+    );
+  }
+}
+
+class LikeButtonPage extends StatefulWidget {
+  const LikeButtonPage({super.key});
+
+  @override
+  State<LikeButtonPage> createState() => _LikeButtonPageState();
+}
+
+class _LikeButtonPageState extends State<LikeButtonPage> {
+  bool _isLiked = false; // state untuk status like
+  int _likeCount = 10;
+
+  void _toggleLike() {
+    setState(() {
+      if (_isLiked) {
+        _likeCount--;
+        _isLiked = false;
+      } else {
+        _likeCount++;
+        _isLiked = true;
+      }
+    });
+  }
+
+  @override
   int _counter = 0;
 
   void _incrementCounter() {
@@ -26,28 +58,20 @@ class _Praktikum9State extends State<Praktikum9> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: Text("Like Button")),
+      appBar: AppBar(title: const Text('Like Button')),
       body: Center(
         child: Column(
+          mainAxisAlignment: MainAxisAlignment.center,
           children: [
-            Text("Klik Tombol Tambah atau Kurang", style: TextStyle(fontSize: 24)),
-            Text('$_counter', style: TextStyle(fontSize: 40)),
-            Row(
-              mainAxisAlignment: MainAxisAlignment.center,
-              children: [
-                ElevatedButton(
-                  style: ElevatedButton.styleFrom(backgroundColor: Colors.blue.shade700, padding: EdgeInsets.symmetric(horizontal: 20, vertical: 10)),
-                  onPressed: _decrementCounter,
-                  child: Text("Kurang", style: TextStyle(fontSize: 24, color: Colors.white)),
-                ),
-                SizedBox(width: 20),
-                ElevatedButton(
-                  style: ElevatedButton.styleFrom(backgroundColor: Colors.blue.shade700, padding: EdgeInsets.symmetric(horizontal: 20, vertical: 10)),
-                  onPressed: _incrementCounter,
-                  child: Text("Tambah", style: TextStyle(fontSize: 24, color: Colors.white)),
-                ),
-              ],
+            IconButton(
+              icon: Icon(
+                _isLiked ? Icons.favorite : Icons.favorite_border,
+                color: _isLiked ? Colors.red : Colors.grey,
+                size: 48,
+              ),
+              onPressed: _toggleLike,
             ),
+            Text('$_likeCount likes'),
           ],
         ),
       ),
