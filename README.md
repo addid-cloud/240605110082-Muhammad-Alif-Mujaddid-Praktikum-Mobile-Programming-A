@@ -28,8 +28,8 @@ Repositori ini berisi satu aplikasi Flutter yang menggabungkan praktikum dan tug
 | [09](lib/modules/modul_9/) | Pengelolaan state dengan `setState` pada tombol suka dan penghitung tasbih | [PDF](lib/modules/modul_9/240605110082_Muhammad%20Alif%20Mujaddid.pdf) |
 | [10](lib/modules/modul_10/) | Daftar dan detail gim menggunakan API FreeToGame | [PDF](lib/modules/modul_10/240605110082_Muhammad%20Alif%20Mujaddid%20%281%29.pdf) |
 | [11](lib/modules/modul_11/) | Tasbih digital dengan GetX, indikator progres, dan tombol reset | [PDF](lib/modules/modul_11/240605110082_Muhammad%20Alif%20Mujaddid.pdf) |
-| [12](lib/modules/modul_12/) | Reverse geocoding dari koordinat tetap | — |
-| [13](lib/modules/modul_13/) | Demo pengelolaan postingan dengan REST API JSONPlaceholder | — |
+| [12](lib/modules/modul_12/) | Reverse geocoding dari koordinat tetap | [PDF](lib/modules/modul_12/240605110082_Muhammad%20Alif%20Mujaddid.pdf) |
+| [13](lib/modules/modul_13/) | Demo pengelolaan postingan dengan REST API JSONPlaceholder | [PDF](lib/modules/modul_13/240605110082_Muhammad%20Alif%20Mujaddid.pdf) |
 
 ## Penjelasan Modul 12 dan 13
 
