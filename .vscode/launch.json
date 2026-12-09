@@ -1,0 +1,16 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Jelajah Indonesia (Chrome + API)",
+      "request": "launch",
+      "type": "dart",
+      "program": "lib/main.dart",
+      "deviceId": "chrome",
+      "preLaunchTask": "Jalankan proxy wisata",
+      "toolArgs": [
+        "--dart-define=TOURISM_API_BASE_URL=http://127.0.0.1:8080/api"
+      ]
+    }
+  ]
+}

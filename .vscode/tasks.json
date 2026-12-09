@@ -1,0 +1,22 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Jalankan proxy wisata",
+      "type": "process",
+      "command": "python",
+      "args": ["tool/web_server.py", "--reuse-running"],
+      "options": {"cwd": "${workspaceFolder}"},
+      "isBackground": true,
+      "problemMatcher": {
+        "owner": "jelajah-proxy",
+        "pattern": {"regexp": "^(.*):(\\d+):(\\d+): (.*)$", "file": 1, "line": 2, "column": 3, "message": 4},
+        "background": {
+          "activeOnStart": true,
+          "beginsPattern": ".*",
+          "endsPattern": "^Jelajah Indonesia:.*"
+        }
+      }
+    }
+  ]
+}
