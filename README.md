@@ -160,6 +160,12 @@ flutter test
 
 ## Pengujian dan dokumentasi laporan
 
+[Laporan UAS Jelajah Indonesia (PDF)](Laporan_UAS_Jelajah_Indonesia.pdf) ·
+[Versi Word (DOCX)](Laporan_UAS_Jelajah_Indonesia.docx)
+
+Laporan UAS memuat teknologi, alur pengguna, tangkapan layar tiap fitur,
+dan hasil pengujian aplikasi.
+
 [Laporan Praktikum Jelajah Indonesia (PDF)](Laporan_Praktikum_Jelajah_Indonesia.pdf)
 mendokumentasikan empat sesi demonstrasi, status fitur, kendala, dan usulan
 evaluasi untuk Aslab.
