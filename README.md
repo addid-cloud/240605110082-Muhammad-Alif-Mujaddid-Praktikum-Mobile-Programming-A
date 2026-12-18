@@ -6,6 +6,11 @@
 
 Repositori ini berisi satu aplikasi Flutter yang menggabungkan praktikum dan tugas Modul 01–13. Setiap modul dapat dibuka dari menu **Praktikum Mobile**.
 
+## Tugas UTS dan UAS
+
+- **UTS — Praktikum Modul 01–13:** dokumentasi dan source code tersedia di branch ini.
+- **UAS — Jelajah Indonesia:** [lihat aplikasi dan laporan di branch `uas-jelajah-indonesia`](https://github.com/addid-cloud/240605110082-Muhammad-Alif-Mujaddid-Praktikum-Mobile-Programming-A/tree/uas-jelajah-indonesia). Laporan tersedia dalam PDF dan DOCX.
+
 ## Struktur proyek
 
 - [`lib/main.dart`](lib/main.dart) menjalankan aplikasi.
