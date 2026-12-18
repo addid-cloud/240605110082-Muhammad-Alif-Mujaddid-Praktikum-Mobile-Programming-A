@@ -97,6 +97,4 @@ flutter run -t lib/main.dart
 
 Pilih modul dari menu **Praktikum Mobile** setelah aplikasi terbuka. Siapkan koneksi internet untuk modul yang mengambil data dari API.
 
-## Sumber kode awal
 
-Proyek ini dikembangkan dari [nabilareyna/praktikum_mobile](https://github.com/nabilareyna/praktikum_mobile/tree/3cdb4900a141b73ae30dd26b7eee3caaf619d897).
