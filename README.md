@@ -4,6 +4,11 @@ Jelajah Indonesia adalah prototipe aplikasi mobile untuk menemukan destinasi
 wisata nusantara. Beranda menggunakan data contoh lokal, sedangkan halaman
 Jelajah dan Detail terhubung ke API Wisata Indonesia publik.
 
+## Tugas UTS dan UAS
+
+- **UTS — Praktikum Modul 01–13:** [lihat di branch `main`](https://github.com/addid-cloud/240605110082-Muhammad-Alif-Mujaddid-Praktikum-Mobile-Programming-A/tree/main).
+- **UAS — Jelajah Indonesia:** [lihat aplikasi dan laporan di branch `uas-jelajah-indonesia`](https://github.com/addid-cloud/240605110082-Muhammad-Alif-Mujaddid-Praktikum-Mobile-Programming-A/tree/uas-jelajah-indonesia). Laporan tersedia dalam [PDF](Laporan_UAS_Jelajah_Indonesia.pdf) dan [DOCX](Laporan_UAS_Jelajah_Indonesia.docx).
+
 ## Halaman aplikasi
 
 - **Masuk dan daftar** — akun lokal untuk demo, validasi email, kata sandi
